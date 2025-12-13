@@ -129,4 +129,3 @@ for(let i = 0; i < butun.length; i++) {
 
 //Array👇
 //1----
-let son = 13;
